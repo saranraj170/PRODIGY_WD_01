@@ -1,0 +1,261 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+section {
+    scroll-margin-top: 100px; /* navbar height + a little extra */
+}
+
+#navbar.scrolled{
+    background: #006590;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.3);
+}
+
+.header {
+    background: transparent;
+    background-color: #0F172A;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 40px;
+    width: 100%;
+    position: fixed;
+    top: 0;
+    left: 0;
+    box-sizing: border-box;
+    transition: 0.3s;
+}
+
+.header h1,
+li,
+ul {
+    display: inline-block;
+}
+
+.header h1 {
+    font-size: 40px;
+    margin-right: 0;
+    padding-left: 20px;
+}
+
+.header ul {
+    text-decoration: none;
+}
+
+.header li {
+    padding-right: 30px;
+    font-size: 20px;
+}
+
+.header a {
+    text-decoration: none;
+    color: white;
+}
+
+.header a:hover{
+    color: #38BDF8;
+}
+
+/* Home */
+
+.home {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+    height: 1000px;
+    background: linear-gradient(rgba(15,23,42,0.6),rgba(15,23,42,0.6)),url(background.jpg);
+    background-size: cover;
+    background-position: center;
+}
+
+.home h1{
+    color: #CBD5E1;
+    margin-left: 0;
+    padding-top: 0;
+    font-size: 75px;
+    max-width: 1000px;
+}
+
+.home h3{
+    color: #E2E8F0;
+    margin-left: 0;
+    font-size: 35px;
+    max-width: 900px;
+}
+
+/* About */
+
+.about{
+    background-color: #111827;
+    color: white;
+    padding: 40px;
+    padding-left: 90px;
+    padding-right: 90px;
+    text-align: center;
+}
+
+.about h2{
+    padding-bottom: 15px;
+    font-size: 32px;
+}
+
+.about p{
+    font-size: 19px;
+    padding: 5px;
+}
+
+/* Services */
+
+.services{
+    background-color: #1E293B;
+    text-align: center;
+}
+
+.container{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    padding: 10px;
+    padding-bottom: 30px;
+}
+
+.services h2{
+    color: white;
+    padding: 10px;
+    font-size: 35px;
+    padding-bottom: 30px;
+}
+
+.one,.two,.three{
+    background-color: #38BDF8;
+    width: 300px;
+    height: fit-content;
+    border-radius: 25px;
+    border: solid white 2px;
+    box-shadow: 5px 5px 10px 5px;
+}
+
+.one h2, .two h2, .three h2{
+    color: #111827;
+    font-size:  27px; 
+    text-decoration: underline;
+    padding: 5px;
+    padding-top: 20px;
+}
+
+.one p, .two p, .three p{
+    font-size: 20px;
+    padding-bottom: 15px;
+    padding-right: 25px;
+    padding-left: 25px;
+    padding-top: 10px;
+}
+
+/* Contact */
+
+.contact{
+    background-color: #111827;
+}
+
+.contact h2{
+    color: white;
+    font-size: 32px;
+    padding: 20px;
+    text-align: center;
+}
+
+.contactbox{
+    display: flex;
+    justify-content: center;
+    gap: 80px;
+    padding-bottom: 30px;
+    color: white;
+
+}
+
+.contactbox .left, .contactbox .right{
+    width: auto;
+}
+
+.contactbox .left p{
+    padding: 5px;
+}
+
+
+/* Footer */
+
+.footer{
+    background-color: #1E293B;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+
+/* Media Query */
+
+@media screen and (max-width:768px) {
+    
+    .header{
+        flex-direction:column;
+        padding: 15px;
+    }
+
+    .header h1{
+        font-size: 28px;
+        padding-left: 0;
+        margin-bottom:10px
+    }
+
+    .header ul{
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .header li{
+        padding: 10px;
+    }
+
+    .home h1{
+        font-size: 40px;
+    }
+
+    .home h3{
+        font-size: 22px;
+    }
+
+    .container{
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .one, .two, .three{
+        width: 90%;
+        margin-bottom: 20px;
+    }
+
+    .contactbox{
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .contactbox .left p, .contactbox .right p{
+        margin-left: 0;
+    }
+
+    hr{
+        width: 80px;
+        margin: 20px 0;
+    }
+}

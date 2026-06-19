@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Document</title>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <section class="header" id="navbar">
+        <h1>TechNova Solutions</h1>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </section>
+
+    <!-- Hero -->
+    <section class="home" id="home">
+        <h1>Innovative Tech Solutions for Modern Businesses</h1>
+        <h3>We build websites, mobile apps, and cloud solutions that help businesses grow</h3>
+    </section>
+
+    <!-- About -->
+    <section class="about" id="about">
+        <h2>About TechNova</h2>
+        <p>TechNova is a forward-thinking technology company dedicated to delivering innovative digital solutions for
+            businesses of all sizes. We specialize in web development, mobile applications, cloud computing, and custom
+            software solutions.</p>
+        <p>Our mission is to help organizations transform their ideas into powerful digital products through
+            cutting-edge technology, creativity, and expertise. We strive to provide reliable, scalable, and
+            user-friendly solutions that drive growth and success.</p>
+    </section>
+
+    <!-- Service -->
+    <section class="services" id="services">
+        <h2>Services</h2>
+        <div class="container">
+            <div class="one">
+                <h2>Web Development 💻</h2>
+                <p>Custom websites and web applications built with modern technologies to deliver fast, responsive, and
+                    user-friendly experiences.</p>
+            </div>
+
+            <div class="two">
+                <h2>Mobile App Development 📱</h2>
+                <p>We create powerful Android and iOS applications that help businesses connect with customers anytime,
+                    anywhere.</p>
+            </div>
+
+            <div class="three">
+                <h2>Cloud Solutions ☁️</h2>
+                <p>Secure and scalable cloud infrastructure solutions to improve performance, storage, and business
+                    efficiency.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="contact" id="contact">
+        <h2>Contact Information</h2>
+        <div class="contactbox">
+            <div class="left">
+                <p>📍 Head Office</p>
+                <p>TechNova Solutions</p>
+                <p>Tidel Park, Rajiv Gandhi Salai,</p>
+                <p>Chennai, Tamil Nadu 600113, India</p>
+            </div>
+            <hr>
+            <div class="right">
+                <p>📧 Email</p>
+                <p>contact@technovasolutions.com</p><br>
+                <p>📞 Phone</p>
+                <p>+91 44 4567 8901</p><br>
+                <p>🌐 Website</p>
+                <p>www.technovasolutions.com</p>
+            </div>
+        </div><br><br>
+    </section>
+
+    <!-- Footer -->
+    <section class="footer">
+        <p>© 2026 TechNova Solutions. All Rights Reserved.</p>
+        <p>Innovating the Future Through Technology.</p>
+    </section>
+
+    <script>
+        const navbar = document.getElementById("navbar");
+
+        window.addEventListener("scroll", () => {
+            if (window.scrollY > 50) {
+                navbar.classList.add("scrolled");
+            }
+            else {
+                navbar.classList.remove("scrolled");
+            }
+        });
+    </script>
+
+</body>
+
+</html>
